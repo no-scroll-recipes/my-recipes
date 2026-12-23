@@ -1,0 +1,19 @@
+---
+title: "About"
+toc: false
+---
+
+I regret to inform you that this site lacks a sprawling newsletter pop-up, a 14-paragraph origin story involving my great-aunt’s farmhouse, and a video player that follows you down the screen like a needy golden retriever. Please try to survive the disorienting quiet of just reading the ingredients.
+
+### What You Won't Find Here
+- **A "Jump to Recipe" button.** The recipe is already at the top of the page. I know—disorienting.
+- **Auto-playing videos** of someone aggressively whispering while grating Parmesan.
+- **SEO-mandated essays** explaining what pasta is, why garlic tastes good, or how a crisp autumn afternoon reminded me to boil water.
+- **Cookie banners** asking you to manage your "legitimate interest" preferences before dinner.
+
+### What You *Will* Find
+- **Ingredients** you can actually scan in three seconds.
+- **Instructions** written in the order you actually need to do them.
+- **A Print button** that strips out everything except the recipe, just in case you like cooking off paper.
+
+If you encounter any unexpected calm while browsing, rest assured it is a feature, not a bug.

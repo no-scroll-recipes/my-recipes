@@ -1,0 +1,25 @@
+/* css styles */
+/* Consistent card image heights */
+.quarto-grid-item .card-img-top {
+  height: 220px;
+  object-fit: cover;
+}
+
+/* Subtle hover lift on recipe cards */
+.quarto-grid-item {
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.quarto-grid-item:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
+}
+
+/* Clean ingredient list spacing */
+ul li {
+  margin-bottom: 0.35rem;
+}
+
+ol li {
+  margin-bottom: 0.65rem;
+}

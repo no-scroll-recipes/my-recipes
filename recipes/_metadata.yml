@@ -1,0 +1,11 @@
+# recipes/_metadata.yml
+freeze: false
+title-block-banner: false
+toc: false
+include-before-body:
+  text: |
+    <div class="d-flex justify-content-end no-print" style="margin-bottom: 0.75rem;">
+      <button onclick="window.print()" class="btn btn-outline-secondary btn-sm">
+        Print Recipe
+      </button>
+    </div>
